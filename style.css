@@ -1,27 +1,69 @@
-body{
-    background-color: lightblue;
-    font-family: Montserrat;
-
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg,#1f2b4a,#5b2a6b);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
 }
 
-#gameBoard{
-    border-top: 2px solid;
-    border-bottom: 2px solid;
-}
-#gameContainer{
-    margin-top: 5vmin;
-    text-align: center;
+.container {
+  text-align: center;
+  width: 960px;
+  max-width: 95vw;
 }
 
-#scoreText{
-    font-size: 100px;
+h1 { margin: 8px 0 4px; font-weight: 600; }
+
+.toolbar {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:8px;
+  flex-wrap:wrap;
 }
 
-#resetBtn{
-    font-size: 22px;
-    width: 100px;
-    height: 50px;
-    border: 3px solid;
-    cursor: pointer;
+.toolbar button {
+  padding:8px 12px;
+  border-radius:8px;
+  border: none;
+  cursor:pointer;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  font-weight:600;
+}
 
+#score {
+  min-width:70px;
+  background: rgba(0,0,0,0.25);
+  padding:6px 10px;
+  border-radius:8px;
+  font-weight:700;
+}
+
+.hint {
+  font-size:12px;
+  opacity:0.9;
+}
+
+#gameCanvas {
+  display:block;
+  margin: 12px auto;
+  background: #000;
+  border: 4px solid #fff;
+  border-radius:10px;
+  width:900px;
+  height:500px;
+  max-width: 100%;
+  touch-action: none; /* let touchmove be detected */
+}
+
+.footer {
+  margin-top:8px;
+  font-size:12px;
+  opacity:0.9;
 }

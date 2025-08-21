@@ -1,23 +1,32 @@
-# Ping Pong Game
+# 🏓 Ping Pong Game
 
-This is a simple Ping Pong Game created using HTML, CSS, and JavaScript.  
-Players can control paddles using keyboard keys and play a classic ping pong game in the browser.
+A simple **Ping Pong (Table Tennis) Game** built using **HTML, CSS, and JavaScript**.  
+This project demonstrates **basic game development concepts** such as collision detection, movement, and scoring.
 
-## Features
-- Two-player game
-- Score tracking
-- Paddle movement with keyboard
-- Ball collision detection
+---
 
-## How to Play
-- Player 1: Use `W` and `S` keys to move paddle up and down  
-- Player 2: Use `Arrow Up` and `Arrow Down` keys  
-- First player to reach winning score wins
+## 🎮 Features
+- ✅ Player vs Computer gameplay  
+- ✅ Smooth paddle and ball movement  
+- ✅ Collision detection with walls and paddles  
+- ✅ Scoring system with reset option  
+- ✅ Responsive and lightweight  
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+---
 
-## Screenshot
-![Ping Pong Screenshot](screenshot.png)
+## 📸 Screenshot
+![Ping Pong Game Screenshot](screenshot.png)
+
+---
+
+## 🛠️ Technologies Used
+- **HTML5** – For game structure  
+- **CSS3** – For styling and layout  
+- **JavaScript** – For game logic  
+
+---
+
+## 🚀 How to Play
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/NikitaCKyatanavar/Ping-Pong-Game.git

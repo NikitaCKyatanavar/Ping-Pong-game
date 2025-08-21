@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ping Pong Game</title>
-    <link rel="stylesheet" href="style.css">
-  
-
-
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ping Pong — Fixed Controls</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div id="gameContainer">
-    <canvas id="gameBoard" width="500" height="500"></canvas>
-    <div id="scoreText">0 : 0</div>
-    <button id="resetBtn">Reset</button>
+  <div class="container">
+    <h1>Ping Pong</h1>
+
+    <div class="toolbar">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+      <div id="score">0 : 0</div>
+      <div class="hint">Controls: Arrow ↑ / ↓ or W / S. Move mouse (left half) or touch to control left paddle.</div>
     </div>
 
-    <script src="script.js"></script>
+    <canvas id="gameCanvas" tabindex="0"></canvas>
+
+    <footer class="footer">Player — Left &nbsp; | &nbsp; AI — Right</footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
